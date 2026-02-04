@@ -1,0 +1,12 @@
+25-05-16 16:05:12.401 [http-nio-8000-exec-8] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet' 
+25-05-16 16:05:12.407 [http-nio-8000-exec-8] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet' 
+25-05-16 16:05:12.409 [http-nio-8000-exec-8] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 2 ms 
+25-05-16 16:05:12.632 [http-nio-8000-exec-1] INFO  c.p.H.controller.AuthController - Received registration request for user: hishu@gmail.com 
+25-05-16 16:05:13.224 [http-nio-8000-exec-1] INFO  c.p.H.controller.AuthController - User registered successfully: hishu@gmail.com 
+25-05-16 16:05:13.272 [http-nio-8000-exec-5] INFO  c.p.H.controller.AuthController - Received login request for user: hishu@gmail.com 
+25-05-16 16:05:13.757 [http-nio-8000-exec-5] INFO  c.p.H.controller.AuthController - User hishu@gmail.com logged in successfully. JWT token generated. 
+25-05-16 16:05:13.773 [http-nio-8000-exec-2] INFO  c.p.H.controller.AuthController - Received request to get user data for email: hishu@gmail.com 
+25-05-16 16:05:13.773 [http-nio-8000-exec-2] INFO  c.p.H.controller.AuthController - Retrieved user data for email: hishu@gmail.com 
+25-05-16 16:05:13.898 [http-nio-8000-exec-6] INFO  c.p.H.controller.PatientController - Received request to add a new patient: Patient(patientId=null, user=User(userId=6, name=bjkhjggukv, email=hishu@gmail.com, password=$2a$10$GVPK1om84ZkShEH.tQwwIeZ/2DrvZoayqLRSqEizcbBVGp5A2e9J2, role=PATIENT, createdAt=null), dateOfBirth=1990-01-01, gender=MALE, contactNumber=1234567890, medicalHistory=No known allergies.) 
+25-05-16 16:05:14.037 [http-nio-8000-exec-6] INFO  c.p.H.controller.PatientController - Patient created successfully with userId: 3 
+25-05-16 16:05:14.258 [http-nio-8000-exec-9] WARN  o.s.w.s.m.s.DefaultHandlerExceptionResolver - Resolved [org.springframework.web.method.annotation.MethodArgumentTypeMismatchException: Method parameter 'userId': Failed to convert value of type 'java.lang.String' to required type 'java.lang.Integer'; For input string: "undefined"] 

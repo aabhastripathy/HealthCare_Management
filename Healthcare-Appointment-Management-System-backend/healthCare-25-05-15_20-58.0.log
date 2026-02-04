@@ -1,0 +1,2 @@
+25-05-15 20:05:20.858 [http-nio-8000-exec-2] INFO  c.p.H.controller.DoctorController - Received request to get all doctors 
+25-05-15 20:05:20.867 [http-nio-8000-exec-2] INFO  c.p.H.controller.DoctorController - Retrieved 1 doctors 

@@ -1,0 +1,4 @@
+25-12-13 17:12:59.507 [http-nio-8000-exec-1] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet' 
+25-12-13 17:12:59.510 [http-nio-8000-exec-1] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet' 
+25-12-13 17:12:59.513 [http-nio-8000-exec-1] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 3 ms 
+25-12-13 17:12:59.807 [http-nio-8000-exec-3] INFO  c.p.H.controller.AuthController - Received registration request for user: lll@gmail.com 

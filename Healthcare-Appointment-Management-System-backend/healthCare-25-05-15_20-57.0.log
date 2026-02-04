@@ -1,0 +1,8 @@
+25-05-15 20:05:02.301 [http-nio-8000-exec-6] INFO  c.p.H.controller.AuthController - Received login request for user: hiimanshu08@gmail.com 
+25-05-15 20:05:02.374 [http-nio-8000-exec-6] INFO  c.p.H.controller.AuthController - User hiimanshu08@gmail.com logged in successfully. JWT token generated. 
+25-05-15 20:05:02.381 [http-nio-8000-exec-7] INFO  c.p.H.controller.AuthController - Received request to get user data for email: hiimanshu08@gmail.com 
+25-05-15 20:05:02.381 [http-nio-8000-exec-7] INFO  c.p.H.controller.AuthController - Retrieved user data for email: hiimanshu08@gmail.com 
+25-05-15 20:05:02.424 [http-nio-8000-exec-8] INFO  c.p.H.controller.PatientController - Received request to get patient profile for userId: 1 
+25-05-15 20:05:02.430 [http-nio-8000-exec-8] INFO  c.p.H.controller.PatientController - Retrieved patient profile for userId: 1 
+25-05-15 20:05:02.440 [http-nio-8000-exec-9] INFO  c.p.H.c.AppointmentController - Received request to get appointments by status for patientId: 1, status: [SCHEDULED, RESCHEDULED] 
+25-05-15 20:05:02.442 [http-nio-8000-exec-9] INFO  c.p.H.c.AppointmentController - Successfully fetched 0 appointments by status. 

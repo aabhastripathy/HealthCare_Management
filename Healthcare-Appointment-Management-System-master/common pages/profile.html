@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Profile Page</title>
+
+    <!-- Bootstrap 5.3.3 CSS -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+    />
+
+    <!-- jQuery 3.7.1 -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+    <style>
+    
+      body {
+          background-image: url('/assests/hands-female-doctor-looking-cardiogram-holding-bottle-medicine.jpg'); /* Replace with your image path */
+          background-size: cover;
+          background-position: center;
+          background-repeat: no-repeat;
+          min-height: 100vh;
+      }
+
+      .profile-card {
+        background: #fff;
+        padding: 20px;
+        border-radius: 10px;
+        box-shadow: 0px 2px 10px rgba(0, 0, 0, 0.1);
+        text-align: center;
+        height: 100%;
+      }
+
+      .profile-img {
+        width: 120px;
+        height: 120px;
+        border-radius: 50%;
+        object-fit: cover;
+        border: 3px solid #007bff;
+      }
+
+      .info-card {
+        background: #fff;
+        padding: 15px;
+        border-radius: 10px;
+        box-shadow: 0px 2px 10px rgba(0, 0, 0, 0.1);
+      }
+
+      thead {
+        background: #007bff;
+        color: #ffffff;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <nav
+        id="patient-navbar"
+        class="w-100 navbar navbar-expand-lg navbar-light bg-white shadow-sm rounded mb-3 d-none"
+      >
+        <div class="container" id="navbar">
+          <a
+            class="navbar-brand d-flex align-items-center"
+            href="../patient/dashboard.html"
+          >
+            <i class="fas fa-hospital-user text-primary me-2"></i>
+            MediQueue
+          </a>
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarNav"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+              <li class="nav-item">
+                <a class="nav-link" href="../patient/dashboard.html"
+                  >Dashboard</a
+                >
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="../patient/appointments.html"
+                  >Appointments</a
+                >
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="../patient/medical-history.html"
+                  >Medical History</a
+                >
+              </li>
+              <li class="nav-item">
+                <a class="nav-link active" href="profile.html">Profile</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="../index.html" id="logoutBtn"
+                  >Logout</a
+                >
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+      <nav
+        id="doctor-navbar"
+        class="navbar navbar-expand-lg navbar-light bg-white shadow-sm d-none"
+      >
+        <div class="container">
+          <a
+            class="navbar-brand d-flex align-items-center"
+            href="../doctor/doctorDashboard.html"
+          >
+            <i class="fas fa-hospital-user text-primary me-2"></i>
+            HealthCarePro
+          </a>
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarNav"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+              <li class="nav-item">
+                <a class="nav-link" href="../doctor/doctorDashboard.html"
+                  >Dashboard</a
+                >
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="../doctor/schedule.html">Schedule</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="../common pages/appointments.html"
+                  >Appointments</a
+                >
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="../doctor/patientList.html"
+                  >Patients</a
+                >
+              </li>
+              <li class="nav-item">
+                <a class="nav-link active" href="">Profile</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="../index.html" id="logoutBtn"
+                  >Logout</a
+                >
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+      <div class="row my-2">
+        <!-- Profile Section -->
+        <div class="col-md-4">
+          <div class="profile-card">
+            <img
+              src="../assests/UserAvatar.png"
+              alt="Profile Picture"
+              class="profile-img"
+            />
+            <h3 id="profileName">John Doe</h3>
+            <p class="text-muted" id="profileAge">Age: 30</p>
+            <p class="text-muted" id="profileGender">Gender: Male</p>
+          </div>
+        </div>
+
+        <!-- Information Section -->
+        <div class="col-md-8">
+          <div class="info-card">
+            <h4 class="text-primary">📋 Basic Information</h4>
+            <hr />
+            <p>
+              <strong>Email:</strong>
+              <span id="profileEmail">johndoe@example.com</span>
+            </p>
+            <p>
+              <strong>Phone:</strong>
+              <span id="profilePhone">+123 456 7890</span>
+            </p>
+            <p>
+              <strong>Address:</strong>
+              <span id="profileAddress">New York, USA</span>
+            </p>
+
+            <h4 class="text-primary mt-4">🏥 Medical Details</h4>
+            <hr />
+            <p>
+              <strong>Blood Group:</strong> <span id="profileBlood">O+</span>
+            </p>
+            <p>
+              <strong>Allergies:</strong>
+              <span id="profileAllergies">None</span>
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Appointment History -->
+      <div class="mt-4">
+        <div class="info-card">
+          <h4 class="text-primary">📅 Appointment History</h4>
+          <hr />
+          <table class="table table-bordered text-center">
+            <thead>
+              <tr>
+                <th>Date</th>
+                <th>Name</th>
+                <th>Reason</th>
+                <th>Status</th>
+              </tr>
+            </thead>
+            <tbody id="appointmentTable">
+              <tr>
+                <td colspan="4">Loading...</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script>
+        var profileData = {
+              name: "John Doe",
+              age: 30,
+              gender: "Male",
+              email: "johndoe@example.com",
+              phone: "+123 456 7890",
+              address: "New York, USA",
+              bloodGroup: "O+",
+              allergies: "None"
+          };
+      $(document).ready(function () {
+
+          var userType = localStorage.getItem("userType"); // Debugging
+
+                  if (userType=="DOCTOR") {
+                    $("#profileGender").addClass("d-none")
+                      $('#doctor-navbar').removeClass('d-none');
+                    //   link.attr("href", "../doctor/doctorDashboard.html");  // Redirect to page1.html
+                    //   console.log(link.attr("href"));
+                      $.ajax({
+                            url: `http://localhost:8000/api/doctor/user/${localStorage.getItem('userId')}/doctor/profile`,
+                            type: "GET",
+                            dataType: "json",
+                            headers: {
+                                Authorization:
+                                    "Bearer " + localStorage.getItem("bearerToken"),
+
+                                },
+                            success: function(response){
+                                console.log(response)
+                                profileData = response;
+                                $("#profileName").text(profileData.user.name);
+                                // $("#profileAge").text("Age: " + profileData.age);
+                                // $("#profileGender").text("Gender: " + profileData.gender);
+                                $("#profileEmail").text(profileData.user.email);
+                                $("#profilePhone").text(profileData.contactNumber);
+                                $("#profileAddress").text(profileData.address);
+                                $("#profileBlood").text(profileData.bloodGroup);
+                                $("#profileAllergies").text(profileData.allergies);
+                                $.ajax({
+                              url: `http://localhost:8000/api/appointments/status?patientUserId=${localStorage.getItem("userId")}&status=CANCELLED&status=BLOCKED&status=SCHEDULED`,
+                              method: "GET",
+                              dataType: "json",
+                              headers: {
+                                Authorization: 'Bearer ' + localStorage.getItem('bearerToken'),
+                              },
+                              success: function(response) {
+                                console.log("Appointments by Status:", response);
+                                if (response && response.message) {
+                                  console.log(response.message);
+                                }
+                                $("#appointmentTable").empty();
+                                appointments = response.appointments
+                                if (appointments.length === 0) {
+                                    $("#appointmentTable").append("<tr><td colspan='4' class='text-danger'>No appointments found.</td></tr>");
+                                } else {
+                                    loadAppointments(appointments)
+                                }
+                                
+                      
+                              },
+                              error: function(error) {
+                                console.error("Error fetching filtered appointments:", error);
+                                if (error.responseJSON && error.responseJSON.message) {
+                                  console.error("Error Message:", error.responseJSON.message);
+                                } else {
+                                  console.error("An unexpected error occurred.");
+                                }
+                              }
+                            });
+                                },
+                            error: function(error){
+                                console.error("Error fetching doctor data", error)
+                            }
+                            })
+                        }
+                  else {
+                      $('#patient-navbar').removeClass('d-none');
+                      // link.attr("href", "../patient/dashboard.html"); // Default redirection
+                      $.ajax({
+                            url: `http://localhost:8000/api/patient/profile/${localStorage.getItem('userId')}`,
+                            type: "GET",
+                            dataType: "json",
+                            headers: {
+                                Authorization:
+                                    "Bearer " + localStorage.getItem("bearerToken"),
+
+                                },
+                            success: function(response){
+                                console.log(response)
+                                profileData = response;
+                                $("#profileName").text(profileData.user.name);
+                                // $("#profileAge").text("Age: " + profileData.age);
+                                $("#profileGender").text("Gender: " + profileData.gender);
+                                $("#profileEmail").text(profileData.user.email);
+                                $("#profilePhone").text(profileData.contactNumber);
+                                $("#profileAddress").text(profileData.address);
+                                $("#profileBlood").text(profileData.bloodGroup);
+                                $("#profileAllergies").text(profileData.allergies);
+                                
+                                },
+                            error: function(error){
+                                console.error("Error fetching doctor data", error)
+                            }
+                            });
+                            $.ajax({
+                              url: `http://localhost:8000/api/appointments/status?patientUserId=${localStorage.getItem("userId")}&status=CANCELLED&status=BLOCKED&status=SCHEDULED`,
+                              method: "GET",
+                              dataType: "json",
+                              headers: {
+                                Authorization: 'Bearer ' + localStorage.getItem('bearerToken'),
+                              },
+                              success: function(response) {
+                                console.log("Appointments by Status:", response);
+                                if (response && response.message) {
+                                  console.log(response.message);
+                                }
+                                $("#appointmentTable").empty();
+                                appointments = response.appointments
+                                if (appointments.length === 0) {
+                                    $("#appointmentTable").append("<tr><td colspan='4' class='text-danger'>No appointments found.</td></tr>");
+                                } else {
+                                    loadAppointments(appointments)
+                                }
+                                
+                      
+                              },
+                              error: function(error) {
+                                console.error("Error fetching filtered appointments:", error);
+                                if (error.responseJSON && error.responseJSON.message) {
+                                  console.error("Error Message:", error.responseJSON.message);
+                                } else {
+                                  console.error("An unexpected error occurred.");
+                                }
+                              }
+                            });
+                  }
+
+          var appointments = [
+              { date: "2024-03-01", doctor: "Dr. Smith", reason: "Flu", status: "Completed" },
+              { date: "2024-02-15", doctor: "Dr. John", reason: "High BP", status: "Pending" },
+              { date: "2023-12-20", doctor: "Dr. Patel", reason: "Diabetes", status: "Completed" }
+          ];
+
+          // Load Profile Data
+          function loadAppointments(appointments){
+            $.each(appointments, function (index, appt) {
+                  let statusColor = appt.status == "CANCELLED" ? "warning" : "success";
+                  $("#appointmentTable").append(`
+                      <tr>
+                          <td>${appt.appointmentDate}</td>
+                          <td>${appt.doctor.user.name}</td>
+                          <td>${appt.reason}</td>
+                          <td><span class="badge bg-${statusColor}">${appt.status}</span></td>
+                      </tr>
+                  `);
+              });
+          }
+
+          // Load Appointment History
+          
+      });
+    </script>
+  </body>
+</html>

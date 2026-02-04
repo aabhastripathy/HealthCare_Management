@@ -1,0 +1,14 @@
+25-05-15 14:05:07.644 [http-nio-8000-exec-1] WARN  o.s.w.s.m.s.DefaultHandlerExceptionResolver - Resolved [org.springframework.web.method.annotation.MethodArgumentTypeMismatchException: Method parameter 'userId': Failed to convert value of type 'java.lang.String' to required type 'java.lang.Integer'; For input string: "undefined"] 
+25-05-15 14:05:12.661 [http-nio-8000-exec-10] INFO  c.p.M.controller.AuthController - Received login request for user: hiimanshu08@gmail.com 
+25-05-15 14:05:12.786 [http-nio-8000-exec-10] INFO  c.p.M.controller.AuthController - User hiimanshu08@gmail.com logged in successfully. JWT token generated. 
+25-05-15 14:05:12.866 [http-nio-8000-exec-4] INFO  c.p.M.controller.AuthController - Received request to get user data for email: hiimanshu08@gmail.com 
+25-05-15 14:05:12.866 [http-nio-8000-exec-4] INFO  c.p.M.controller.AuthController - Retrieved user data for email: hiimanshu08@gmail.com 
+25-05-15 14:05:12.949 [http-nio-8000-exec-9] INFO  c.p.M.controller.PatientController - Received request to get patient profile for userId: 1 
+25-05-15 14:05:12.973 [http-nio-8000-exec-9] INFO  c.p.M.controller.PatientController - Retrieved patient profile for userId: 1 
+25-05-15 14:05:13.009 [http-nio-8000-exec-2] INFO  c.p.M.c.AppointmentController - Received request to get appointments by status for patientId: 1, status: [SCHEDULED, RESCHEDULED] 
+25-05-15 14:05:13.015 [http-nio-8000-exec-2] INFO  c.p.M.c.AppointmentController - Successfully fetched 0 appointments by status. 
+25-05-15 14:05:21.108 [SpringApplicationShutdownHook] INFO  o.s.b.w.e.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete 
+25-05-15 14:05:21.116 [tomcat-shutdown] INFO  o.s.b.w.e.tomcat.GracefulShutdown - Graceful shutdown complete 
+25-05-15 14:05:21.116 [SpringApplicationShutdownHook] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default' 
+25-05-15 14:05:21.116 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated... 
+25-05-15 14:05:21.138 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed. 

@@ -1,0 +1,19 @@
+25-12-13 17:12:00.240 [http-nio-8000-exec-3] INFO  c.p.H.controller.AuthController - User registered successfully: lll@gmail.com 
+25-12-13 17:12:00.297 [http-nio-8000-exec-4] INFO  c.p.H.controller.AuthController - Received login request for user: lll@gmail.com 
+25-12-13 17:12:00.633 [http-nio-8000-exec-4] INFO  c.p.H.controller.AuthController - User lll@gmail.com logged in successfully. JWT token generated. 
+25-12-13 17:12:00.660 [http-nio-8000-exec-7] INFO  c.p.H.controller.AuthController - Received request to get user data for email: lll@gmail.com 
+25-12-13 17:12:00.668 [http-nio-8000-exec-7] INFO  c.p.H.controller.AuthController - Retrieved user data for email: lll@gmail.com 
+25-12-13 17:12:00.864 [http-nio-8000-exec-9] INFO  c.p.H.controller.PatientController - Received request to add a new patient: Patient(patientId=null, user=User(userId=7, name=patient, email=lll@gmail.com, password=$2a$10$MW6HNVSfSTT6TLwS3ejVpO3p/RYHYnSdPBqFa9oaLCSzU/Ikcb5IO, role=PATIENT, createdAt=null), dateOfBirth=1990-01-01, gender=MALE, contactNumber=1234567890, medicalHistory=No known allergies.) 
+25-12-13 17:12:00.962 [http-nio-8000-exec-9] INFO  c.p.H.controller.PatientController - Patient created successfully with userId: 4 
+25-12-13 17:12:02.093 [http-nio-8000-exec-10] WARN  o.s.w.s.m.s.DefaultHandlerExceptionResolver - Resolved [org.springframework.web.method.annotation.MethodArgumentTypeMismatchException: Method parameter 'userId': Failed to convert value of type 'java.lang.String' to required type 'java.lang.Integer'; For input string: "undefined"] 
+25-12-13 17:12:10.847 [http-nio-8000-exec-3] INFO  c.p.H.controller.DoctorController - Received request to get all doctors 
+25-12-13 17:12:10.873 [http-nio-8000-exec-3] INFO  c.p.H.controller.DoctorController - Retrieved 3 doctors 
+25-12-13 17:12:34.178 [http-nio-8000-exec-2] INFO  c.p.H.controller.AuthController - Received request to get user data for email: lll@gmail.com 
+25-12-13 17:12:34.183 [http-nio-8000-exec-2] INFO  c.p.H.controller.AuthController - Retrieved user data for email: lll@gmail.com 
+25-12-13 17:12:34.236 [http-nio-8000-exec-6] WARN  o.s.w.s.m.s.DefaultHandlerExceptionResolver - Resolved [org.springframework.web.method.annotation.MethodArgumentTypeMismatchException: Method parameter 'patientUserId': Failed to convert value of type 'java.lang.String' to required type 'java.lang.Integer'; For input string: "undefined"] 
+25-12-13 17:12:35.136 [http-nio-8000-exec-7] INFO  c.p.H.controller.AuthController - Received request to get user data for email: lll@gmail.com 
+25-12-13 17:12:35.142 [http-nio-8000-exec-7] INFO  c.p.H.controller.AuthController - Retrieved user data for email: lll@gmail.com 
+25-12-13 17:12:35.174 [http-nio-8000-exec-9] WARN  o.s.w.s.m.s.DefaultHandlerExceptionResolver - Resolved [org.springframework.web.method.annotation.MethodArgumentTypeMismatchException: Method parameter 'patientUserId': Failed to convert value of type 'java.lang.String' to required type 'java.lang.Integer'; For input string: "undefined"] 
+25-12-13 17:12:36.150 [http-nio-8000-exec-5] INFO  c.p.H.controller.AuthController - Received request to get user data for email: lll@gmail.com 
+25-12-13 17:12:36.154 [http-nio-8000-exec-5] INFO  c.p.H.controller.AuthController - Retrieved user data for email: lll@gmail.com 
+25-12-13 17:12:36.185 [http-nio-8000-exec-1] WARN  o.s.w.s.m.s.DefaultHandlerExceptionResolver - Resolved [org.springframework.web.method.annotation.MethodArgumentTypeMismatchException: Method parameter 'patientUserId': Failed to convert value of type 'java.lang.String' to required type 'java.lang.Integer'; For input string: "undefined"] 

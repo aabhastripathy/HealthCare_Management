@@ -1,0 +1,12 @@
+25-05-15 14:05:55.677 [http-nio-8000-exec-1] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet' 
+25-05-15 14:05:55.677 [http-nio-8000-exec-1] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet' 
+25-05-15 14:05:55.677 [http-nio-8000-exec-1] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 0 ms 
+25-05-15 14:05:55.991 [http-nio-8000-exec-10] INFO  c.p.M.controller.AuthController - Received registration request for user: hiimanshu08@gmail.com 
+25-05-15 14:05:56.340 [http-nio-8000-exec-10] INFO  c.p.M.controller.AuthController - User registered successfully: hiimanshu08@gmail.com 
+25-05-15 14:05:56.384 [http-nio-8000-exec-8] INFO  c.p.M.controller.AuthController - Received login request for user: hiimanshu08@gmail.com 
+25-05-15 14:05:56.813 [http-nio-8000-exec-8] INFO  c.p.M.controller.AuthController - User hiimanshu08@gmail.com logged in successfully. JWT token generated. 
+25-05-15 14:05:56.839 [http-nio-8000-exec-7] INFO  c.p.M.controller.AuthController - Received request to get user data for email: hiimanshu08@gmail.com 
+25-05-15 14:05:56.845 [http-nio-8000-exec-7] INFO  c.p.M.controller.AuthController - Retrieved user data for email: hiimanshu08@gmail.com 
+25-05-15 14:05:57.145 [http-nio-8000-exec-5] INFO  c.p.M.controller.PatientController - Received request to add a new patient: Patient(patientId=null, user=User(userId=1, name=Himanshu, email=hiimanshu08@gmail.com, password=$2a$10$QZJ7w4XA2IOp/eXfMpQLGO9ThYpmYrN62w8tmfGuC0cXa75a.qKri, role=PATIENT, createdAt=null), dateOfBirth=1990-01-01, gender=MALE, contactNumber=1234567890, medicalHistory=No known allergies.) 
+25-05-15 14:05:57.271 [http-nio-8000-exec-5] INFO  c.p.M.controller.PatientController - Patient created successfully with userId: 1 
+25-05-15 14:05:58.126 [http-nio-8000-exec-3] WARN  o.s.w.s.m.s.DefaultHandlerExceptionResolver - Resolved [org.springframework.web.method.annotation.MethodArgumentTypeMismatchException: Method parameter 'userId': Failed to convert value of type 'java.lang.String' to required type 'java.lang.Integer'; For input string: "undefined"] 

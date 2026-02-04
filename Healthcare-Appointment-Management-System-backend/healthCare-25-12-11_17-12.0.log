@@ -1,0 +1,13 @@
+25-12-11 17:12:13.993 [http-nio-8000-exec-3] INFO  c.p.H.controller.AuthController - Received registration request for user: fff@gmail.com 
+25-12-11 17:12:14.105 [http-nio-8000-exec-3] INFO  c.p.H.controller.AuthController - User registered successfully: fff@gmail.com 
+25-12-11 17:12:14.238 [http-nio-8000-exec-4] INFO  c.p.H.controller.AuthController - Received login request for user: fff@gmail.com 
+25-12-11 17:12:14.323 [http-nio-8000-exec-4] INFO  c.p.H.controller.AuthController - User fff@gmail.com logged in successfully. JWT token generated. 
+25-12-11 17:12:14.339 [http-nio-8000-exec-5] INFO  c.p.H.controller.AuthController - Received request to get user data for email: fff@gmail.com 
+25-12-11 17:12:14.342 [http-nio-8000-exec-5] INFO  c.p.H.controller.AuthController - Retrieved user data for email: fff@gmail.com 
+25-12-11 17:12:14.368 [http-nio-8000-exec-7] INFO  c.p.H.controller.PatientController - Received request to add a new patient: Patient(patientId=null, user=User(userId=6, name=Arti, email=fff@gmail.com, password=$2a$10$JvkaSlw6LhD1tgQjue9S7exrr2Wwf/ujoI7l7FpLD6qfrcyOEY.Yq, role=PATIENT, createdAt=null), dateOfBirth=1990-01-01, gender=MALE, contactNumber=1234567890, medicalHistory=No known allergies.) 
+25-12-11 17:12:14.428 [http-nio-8000-exec-7] INFO  c.p.H.controller.PatientController - Patient created successfully with userId: 3 
+25-12-11 17:12:15.384 [http-nio-8000-exec-9] WARN  o.s.w.s.m.s.DefaultHandlerExceptionResolver - Resolved [org.springframework.web.method.annotation.MethodArgumentTypeMismatchException: Method parameter 'userId': Failed to convert value of type 'java.lang.String' to required type 'java.lang.Integer'; For input string: "undefined"] 
+25-12-11 17:12:35.034 [http-nio-8000-exec-2] INFO  c.p.H.controller.DoctorController - Received request to get all doctors 
+25-12-11 17:12:35.066 [http-nio-8000-exec-2] INFO  c.p.H.controller.DoctorController - Retrieved 3 doctors 
+25-12-11 17:12:40.595 [http-nio-8000-exec-1] INFO  c.p.H.controller.DoctorController - Received request to get all doctors 
+25-12-11 17:12:40.604 [http-nio-8000-exec-1] INFO  c.p.H.controller.DoctorController - Retrieved 3 doctors 

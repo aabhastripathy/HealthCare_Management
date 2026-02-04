@@ -1,0 +1,4 @@
+25-12-22 15:12:59.741 [restartedMain] INFO  c.p.H.HealthCareBackendApplication - Starting HealthCareBackendApplication using Java 21.0.8 with PID 20092 (D:\Healthcare-Appointment-Management-System-backend\Healthcare-Appointment-Management-System-backend\target\classes started by Aabhash in D:\Healthcare-Appointment-Management-System-backend\Healthcare-Appointment-Management-System-backend) 
+25-12-22 15:12:59.746 [restartedMain] INFO  c.p.H.HealthCareBackendApplication - The following 1 profile is active: "aabhas" 
+25-12-22 15:12:59.827 [restartedMain] INFO  o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable 
+25-12-22 15:12:59.827 [restartedMain] INFO  o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG' 
